@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oral Cancer Screening - Comprehensive Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #EFF6FF 0%, #E0E7FF 50%, #F3E8FF 100%);
+        }
+    </style>
+</head>
+<body class="gradient-bg min-h-screen">
+    <div class="p-4 md:p-6">
+        <div class="max-w-6xl mx-auto">
+            <!-- Header -->
+            <div class="bg-white rounded-2xl shadow-2xl p-6 md:p-10 mb-6 border-t-4 border-indigo-600">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="bg-indigo-600 p-4 rounded-full">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="text-3xl md:text-5xl font-bold text-gray-800">
+                            Oral Cancer Screening
+                        </h1>
+                        <p class="text-gray-600 text-lg md:text-xl mt-2">
+                            Comprehensive Guide to Detection, Prevention & Risk Factors
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer -->
+            <div class="mt-6 bg-gradient-to-r from-amber-50 to-orange-50 rounded-xl p-6 shadow-lg border-l-4 border-amber-500">
+                <div class="flex items-start gap-3">
+                    <svg class="w-6 h-6 text-amber-600 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    <div>
+                        <h3 class="font-bold text-lg text-amber-900 mb-2">Important Disclaimer</h3>
+                        <p class="text-gray-700">
+                            This information is for educational purposes only and should not replace professional medical advice. 
+                            Always consult with qualified healthcare providers for diagnosis, treatment, and medical guidance. 
+                            If you notice any unusual changes in your mouth, see a dentist or doctor immediately.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Emergency Info -->
+            <div class="mt-4 bg-red-50 rounded-xl p-5 shadow border-l-4 border-red-500">
+                <h3 class="font-bold text-red-900 mb-2">⚠️ Seek Immediate Medical Attention If You Have:</h3>
+                <ul class="text-gray-700 space-y-1 ml-5">
+                    <li>• A sore in your mouth that doesn't heal within 2-3 weeks</li>
+                    <li>• Persistent pain, numbness, or bleeding in the mouth</li>
+                    <li>• A lump or thickening in the cheek, neck, or throat</li>
+                    <li>• Difficulty chewing, swallowing, speaking, or moving the jaw</li>
+                    <li>• White or red patches that don't go away</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => {
+                section.classList.add('hidden');
+            });
+
+            // Show selected section
+            document.getElementById(sectionId).classList.remove('hidden');
+
+            // Update button styles
+            const buttons = document.querySelectorAll('.nav-btn');
+            buttons.forEach(button => {
+                button.classList.remove('bg-gradient-to-r', 'from-indigo-600', 'to-purple-600', 'text-white', 'shadow-lg', 'scale-105');
+                button.classList.add('bg-white', 'text-gray-700');
+            });
+
+            // Highlight active button
+            event.target.closest('button').classList.remove('bg-white', 'text-gray-700');
+            event.target.closest('button').classList.add('bg-gradient-to-r', 'from-indigo-600', 'to-purple-600', 'text-white', 'shadow-lg', 'scale-105');
+
+            // Scroll to top smoothly
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Show definition section by default on load
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelector('button[onclick*="definition"]').classList.remove('bg-white', 'text-gray-700');
+            document.querySelector('button[onclick*="definition"]').classList.add('bg-gradient-to-r', 'from-indigo-600', 'to-purple-600', 'text-white', 'shadow-lg', 'scale-105');
+        });
+    </script>
+</body>
+</html>
+                <div class="bg-indigo-50 p-4 rounded-lg mt-4 border-l-4 border-indigo-600">
+                    <p class="text-gray-700">
+                        <strong>Did you know?</strong> Early detection can increase survival rates from 38% to 84%. Regular screening saves lives.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
+                <button onclick="showSection('definition')" class="nav-btn p-4 md:p-5 rounded-xl font-semibold transition-all bg-white text-gray-700 hover:bg-indigo-50 hover:shadow-md text-sm md:text-base">
+                    <svg class="w-6 h-6 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    <span>Definition</span>
+                </button>
+                <button onclick="showSection('statistics')" class="nav-btn p-4 md:p-5 rounded-xl font-semibold transition-all bg-white text-gray-700 hover:bg-indigo-50 hover:shadow-md text-sm md:text-base">
+                    <svg class="w-6 h-6 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    <span>Statistics</span>
+                </button>
+                <button onclick="showSection('riskIncrease')" class="nav-btn p-4 md:p-5 rounded-xl font-semibold transition-all bg-white text-gray-700 hover:bg-indigo-50 hover:shadow-md text-sm md:text-base">
+                    <svg class="w-6 h-6 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                    </svg>
+                    <span>Risk Factors</span>
+                </button>
+                <button onclick="showSection('riskDecrease')" class="nav-btn p-4 md:p-5 rounded-xl font-semibold transition-all bg-white text-gray-700 hover:bg-indigo-50 hover:shadow-md text-sm md:text-base">
+                    <svg class="w-6 h-6 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                    </svg>
+                    <span>Prevention</span>
+                </button>
+            </div>
+
+            <!-- Content Sections -->
+            <div class="bg-white rounded-2xl shadow-2xl p-6 md:p-10">
+                
+                <!-- Definition Section -->
+                <div id="definition" class="content-section">
+                    <h2 class="text-2xl md:text-4xl font-bold text-gray-800 mb-6 flex items-center gap-3 pb-4 border-b-2 border-gray-200">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        What is Oral Cancer Screening?
+                    </h2>
+                    
+                    <div class="space-y-6">
+                        <div class="relative h-64 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-xl overflow-hidden mb-6 flex items-center justify-center">
+                            <div class="text-center text-white p-8">
+                                <svg class="w-16 h-16 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                                </svg>
+                                <h3 class="text-2xl font-bold">Early Detection Saves Lives</h3>
+                            </div>
+                        </div>
+
+                        <p class="text-lg leading-relaxed text-gray-700">
+                            Oral cancer screening is a systematic examination performed by healthcare professionals to detect signs of cancer or precancerous conditions in the mouth, lips, tongue, gums, throat, and surrounding tissues at early stages when treatment is most effective.
+                        </p>
+                        
+                        <div class="bg-gradient-to-r from-blue-50 to-indigo-50 p-6 rounded-xl border-l-4 border-blue-500">
+                            <h3 class="font-semibold text-xl mb-3 text-blue-900">What Does Screening Involve?</h3>
+                            <div class="space-y-3 text-gray-700">
+                                <p><strong>Visual Examination:</strong> Dentist inspects all areas of the mouth, looking for abnormal tissue, white or red patches, lumps, or irregular surfaces</p>
+                                <p><strong>Physical Palpation:</strong> Feeling the tissues of the mouth, neck, and jaw to detect lumps or abnormalities not visible to the eye</p>
+                                <p><strong>Advanced Tools:</strong> Some dentists use special lights, dyes, or devices to identify suspicious tissues that may require biopsy</p>
+                                <p><strong>Medical History Review:</strong> Discussion of risk factors, symptoms, and lifestyle habits</p>
+                            </div>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="bg-green-50 p-6 rounded-xl border-l-4 border-green-500">
+                                <h3 class="font-semibold text-xl mb-3 text-green-900">Early Detection Benefits</h3>
+                                <ul class="space-y-2 text-gray-700">
+                                    <li>• 84% survival rate when caught early</li>
+                                    <li>• Less invasive treatment options</li>
+                                    <li>• Better quality of life outcomes</li>
+                                    <li>• Lower treatment costs</li>
+                                    <li>• Faster recovery times</li>
+                                </ul>
+                            </div>
+                            <div class="bg-amber-50 p-6 rounded-xl border-l-4 border-amber-500">
+                                <h3 class="font-semibold text-xl mb-3 text-amber-900">Warning Signs to Watch</h3>
+                                <ul class="space-y-2 text-gray-700">
+                                    <li>• Sores that don't heal within 2 weeks</li>
+                                    <li>• White or red patches in mouth</li>
+                                    <li>• Persistent lumps or thickening</li>
+                                    <li>• Difficulty swallowing or chewing</li>
+                                    <li>• Unexplained bleeding or numbness</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Statistics Section -->
+                <div id="statistics" class="content-section hidden">
+                    <h2 class="text-2xl md:text-4xl font-bold text-gray-800 mb-6 flex items-center gap-3 pb-4 border-b-2 border-gray-200">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        Statistics & Prevalence
+                    </h2>
+                    
+                    <div class="space-y-6">
+                        <div class="relative h-64 bg-gradient-to-r from-red-500 to-pink-600 rounded-xl overflow-hidden mb-6 flex items-center justify-center">
+                            <div class="text-center text-white p-8">
+                                <svg class="w-16 h-16 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                                </svg>
+                                <h3 class="text-3xl font-bold mb-2">54,000+</h3>
+                                <p class="text-xl">New Cases Annually in the US</p>
+                            </div>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="bg-red-50 p-6 rounded-xl border-l-4 border-red-500 hover:shadow-lg transition-shadow">
+                                <h3 class="font-bold text-3xl mb-2 text-red-900">54,540</h3>
+                                <p class="text-red-800 font-semibold mb-2">New oral cavity & pharynx cancer cases (US, annually)</p>
+                                <p class="text-sm text-red-700">Includes cancers of the mouth, tongue, and throat</p>
+                            </div>
+                            <div class="bg-orange-50 p-6 rounded-xl border-l-4 border-orange-500 hover:shadow-lg transition-shadow">
+                                <h3 class="font-bold text-3xl mb-2 text-orange-900">11,580</h3>
+                                <p class="text-orange-800 font-semibold mb-2">Deaths per year in the US</p>
+                                <p class="text-sm text-orange-700">One person dies from oral cancer every hour</p>
+                            </div>
+                            <div class="bg-purple-50 p-6 rounded-xl border-l-4 border-purple-500 hover:shadow-lg transition-shadow">
+                                <h3 class="font-bold text-3xl mb-2 text-purple-900">66%</h3>
+                                <p class="text-purple-800 font-semibold mb-2">Overall 5-year survival rate</p>
+                                <p class="text-sm text-purple-700">Varies significantly based on stage at diagnosis</p>
+                            </div>
+                            <div class="bg-indigo-50 p-6 rounded-xl border-l-4 border-indigo-500 hover:shadow-lg transition-shadow">
+                                <h3 class="font-bold text-3xl mb-2 text-indigo-900">2:1</h3>
+                                <p class="text-indigo-800 font-semibold mb-2">Male to female ratio</p>
+                                <p class="text-sm text-indigo-700">Men are twice as likely to develop oral cancer</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-gradient-to-br from-teal-50 to-cyan-50 p-6 rounded-xl border-l-4 border-teal-500">
+                            <h3 class="font-semibold text-xl mb-3 text-teal-900">Global Impact</h3>
+                            <div class="space-y-3 text-gray-700">
+                                <p>• <strong>Worldwide:</strong> Oral cancer accounts for 2-3% of all cancers, with over 377,000 new cases annually</p>
+                                <p>• <strong>Highest rates:</strong> South and Southeast Asia (India, Pakistan, Bangladesh) due to tobacco and betel quid use</p>
+                                <p>• <strong>Mortality:</strong> Approximately 177,000 deaths globally each year</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Risk Increase Section -->
+                <div id="riskIncrease" class="content-section hidden">
+                    <h2 class="text-2xl md:text-4xl font-bold text-gray-800 mb-6 flex items-center gap-3 pb-4 border-b-2 border-gray-200">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                        </svg>
+                        What Increases Risk
+                    </h2>
+                    
+                    <div class="space-y-4">
+                        <div class="relative h-64 bg-gradient-to-r from-red-600 to-orange-600 rounded-xl overflow-hidden mb-6 flex items-center justify-center">
+                            <div class="text-center text-white p-8">
+                                <svg class="w-16 h-16 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                                </svg>
+                                <h3 class="text-2xl font-bold">Know Your Risk Factors</h3>
+                                <p class="mt-2">Understanding risk helps with prevention</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-red-50 p-6 rounded-xl border-l-4 border-red-600">
+                            <h4 class="font-semibold text-xl mb-3 text-red-900">
+                                <span class="bg-red-600 text-white px-3 py-1 rounded-full text-sm mr-2">Highest Risk</span>
+                                Tobacco Use
+                            </h4>
+                            <div class="space-y-3 text-gray-700">
+                                <p><strong>Impact:</strong> Increases risk by 5-10 times compared to non-users</p>
+                                <p><strong>Statistics:</strong> Responsible for 75% of all oral cancer cases</p>
+                                <p><strong>Types:</strong> Cigarettes, cigars, pipes, smokeless tobacco (chewing tobacco, snuff)</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-orange-50 p-6 rounded-xl border-l-4 border-orange-600">
+                            <h4 class="font-semibold text-xl mb-3 text-orange-900">
+                                <span class="bg-orange-600 text-white px-3 py-1 rounded-full text-sm mr-2">Highest Risk</span>
+                                Heavy Alcohol Consumption
+                            </h4>
+                            <div class="space-y-3 text-gray-700">
+                                <p><strong>Impact:</strong> Increases risk by 6 times independently</p>
+                                <p><strong>Synergistic effect:</strong> Combined with tobacco use, risk multiplies to 30-40 times higher</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-yellow-50 p-6 rounded-xl border-l-4 border-yellow-600">
+                            <h4 class="font-semibold text-xl mb-3 text-yellow-900">
+                                <span class="bg-yellow-600 text-white px-3 py-1 rounded-full text-sm mr-2">High Risk</span>
+                                HPV Infection
+                            </h4>
+                            <div class="space-y-3 text-gray-700">
+                                <p><strong>HPV-16 strain:</strong> Linked to 70% of oropharyngeal cancers</p>
+                                <p><strong>Rising trend:</strong> Now accounts for 70% of oropharyngeal cancers in the US</p>
+                                <p><strong>Demographics:</strong> Affecting younger, non-smoking adults (ages 40-55)</p>
+                            </div>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="bg-gray-50 p-5 rounded-xl border border-gray-200">
+                                <h5 class="font-semibold mb-3 text-gray-800">Lifestyle Risk Factors:</h5>
+                                <ul class="space-y-2 text-gray-700 text-sm">
+                                    <li>• Poor oral hygiene</li>
+                                    <li>• Poor nutrition</li>
+                                    <li>• Excessive sun exposure</li>
+                                    <li>• Betel quid chewing</li>
+                                </ul>
+                            </div>
+                            <div class="bg-gray-50 p-5 rounded-xl border border-gray-200">
+                                <h5 class="font-semibold mb-3 text-gray-800">Medical Risk Factors:</h5>
+                                <ul class="space-y-2 text-gray-700 text-sm">
+                                    <li>• Age over 40</li>
+                                    <li>• Male gender (2x risk)</li>
+                                    <li>• Weakened immune system</li>
+                                    <li>• Family history</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Risk Decrease Section -->
+                <div id="riskDecrease" class="content-section hidden">
+                    <h2 class="text-2xl md:text-4xl font-bold text-gray-800 mb-6 flex items-center gap-3 pb-4 border-b-2 border-gray-200">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                        </svg>
+                        What Reduces Risk
+                    </h2>
+                    
+                    <div class="space-y-4">
+                        <div class="relative h-64 bg-gradient-to-r from-green-500 to-emerald-600 rounded-xl overflow-hidden mb-6 flex items-center justify-center">
+                            <div class="text-center text-white p-8">
+                                <svg class="w-16 h-16 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                                </svg>
+                                <h3 class="text-2xl font-bold">Prevention is Powerful</h3>
+                                <p class="mt-2">Small changes can dramatically reduce your risk</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-green-50 p-6 rounded-xl border-l-4 border-green-600">
+                            <h4 class="font-semibold text-xl mb-3 text-green-900">Quit Tobacco</h4>
+                            <div class="space-y-3 text-gray-700">
+                                <p><strong>Timeline of risk reduction:</strong></p>
+                                <ul class="ml-6 space-y-2">
+                                    <li>• After 1 year: Risk drops by 30-40%</li>
+                                    <li>• After 5 years: Risk reduced by 50%</li>
+                                    <li>• After 10 years: Risk reduced by 70%</li>
+                                    <li>• After 20 years: Risk approaches that of never-users</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="bg-teal-50 p-6 rounded-xl border-l-4 border-teal-600">
+                            <h4 class="font-semibold text-xl mb-3 text-teal-900">Limit Alcohol</h4>
+                            <p class="text-gray-700">Moderate or eliminate alcohol consumption. Risk decreases significantly with reduced intake.</p>
+                        </div>
+
+                        <div class="bg-emerald-50 p-6 rounded-xl border-l-4 border-emerald-600">
+                            <h4 class="font-semibold text-xl mb-3 text-emerald-900">HPV Vaccination</h4>
+                            <div class="space-y-2 text-gray-700">
+                                <p><strong>Protection rate:</strong> Can prevent up to 90% of HPV-related cancers</p>
+                                <p><strong>Recommended for:</strong> Ages 11-26 (can extend to 45 with doctor consultation)</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-lime-50 p-6 rounded-xl border-l-4 border-lime-600">
+                            <h4 class="font-semibold text-xl mb-3 text-lime-900">Healthy Diet</h4>
+                            <div class="text-gray-700">
+                                <p class="mb-2"><strong>Risk reduction:</strong> Diet rich in fruits and vegetables can reduce risk by 20-50%</p>
+                                <p><strong>Protective foods:</strong> Cruciferous vegetables, citrus fruits, tomatoes, berries, green tea, leafy greens</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-cyan-50 p-6 rounded-xl border-l-4 border-cyan-600">
+                            <h4 class="font-semibold text-xl mb-3 text-cyan-900">Regular Dental Checkups</h4>
+                            <div class="text-gray-700">
+                                <p><strong>Recommended:</strong> Annual screenings for general population, every 6 months for high-risk individuals</p>
+                                <p class="mt-2"><strong>Impact:</strong> Early detection improves survival rate to 84%</p>
+                            </div>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="bg-gradient-to-br from-green-50 to-emerald-50 p-6 rounded-xl border-2 border-green-300">
+                                <h5 class="font-bold text-lg mb-3 text-green-900">✓ Quick Prevention Checklist</h5>
+                                <ul class="space-y-2 text-gray-700 text-sm">
+                                    <li>✓ Don't use any tobacco products</li>
+                                    <li>✓ Limit alcohol consumption</li>
+                                    <li>✓ Get HPV vaccine (if eligible)</li>
+                                    <li>✓ Eat 5+ servings fruits/vegetables daily</li>
+                                    <li>✓ Visit dentist twice yearly</li>
+                                    <li>✓ Use SPF 30+ lip balm daily</li>
+                                    <li>✓ Brush and floss every day</li>
+                                </ul>
+                            </div>
+                            <div class="bg-gradient-to-br from-blue-50 to-cyan-50 p-6 rounded-xl border-2 border-blue-300">
+                                <h5 class="font-bold text-lg mb-3 text-blue-900">📊 Risk Reduction</h5>
+                                <div class="space-y-2 text-gray-700 text-sm">
+                                    <p>Following prevention strategies provides compound protection:</p>
+                                    <ul class="space-y-1 mt-2">
+                                        <li>• Quit tobacco: <strong>-70%</strong></li>
+                                        <li>• Limit alcohol: <strong>-40%</strong></li>
+                                        <li>• Healthy diet: <strong>-35%</strong></li>
+                                        <li>• Good oral care: <strong>-30%</strong></li>
+                                    </ul>
+                                    <p class="mt-3 font-semibold bg-white p-2 rounded text-xs">
+                                        Combined: Up to 85-90% risk reduction!
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
